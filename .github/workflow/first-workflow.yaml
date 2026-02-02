@@ -1,0 +1,14 @@
+name: CI
+on:
+  push:
+    branches:
+      - main
+    pull_request:
+      branches:
+        - main
+jobs:
+  run-shell-commands:
+    run-on: ubuntu-latest
+    steps:
+      - name: Run a shell command
+        run: echo "Hello, World!"
