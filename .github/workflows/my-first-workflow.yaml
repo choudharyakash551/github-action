@@ -1,0 +1,11 @@
+name: First CI Workflow
+on:
+    push:
+        branches:
+            - main
+jobs:
+    run-shell-commands:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Run a shell command
+              run: echo "This is my first GitHub Actions workflow!"
